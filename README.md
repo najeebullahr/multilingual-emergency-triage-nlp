@@ -1315,18 +1315,21 @@ Healthcare Machine Learning
 
 ---
 
-# Disclaimer
+## Research Context
 
-This repository is intended for academic and research purposes.
+This project was developed as part of the NTCIR-19 MedNLP-CALL research task.
 
-The triage predictions and generated summaries produced by these models are not
-intended to replace trained emergency personnel, healthcare professionals, or
-clinical decision-making systems.
+The work focuses on two emergency-call NLP tasks:
 
-Any real-world deployment would require extensive external validation, safety
-assessment, regulatory review, and human oversight.
+1. Triage classification
+2. Emergency-call summarization
 
----
+The repository documents the experimental methods, model architectures,
+training strategies, evaluation procedures, and reproducibility pipeline used
+for the research task.
+
+The system is intended for research and benchmark evaluation rather than
+direct operational use in emergency medical services.
 
 # Citation
 
