@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw / restricted datasets
+data/
+dataset/
+datasets/
+raw_data/
+private_data/
+train_data/
+test_data/
+blind_test/
+conversations/
+
+# Competition / task files
+submission/
+submissions/
+official_test/
+predictions/private/
+
+# Generated augmentation data
+generated/
+verified/
+merged/
+augmented_data/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+checkpoints/
+models/
+saved_models/
+
+# Hugging Face cache
+.cache/
+huggingface/
+hf_cache/
+
+# Training outputs
+outputs/
+results/
+runs/
+wandb/
+logs/
+
+# Prediction files
+predictions/
+*.pred
+*.log
+
+# Secrets
+.env
+credentials.json
+secrets.json
+*.key
+token.txt
+
+# OS
+.DS_Store
+Thumbs.db
